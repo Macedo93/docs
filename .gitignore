@@ -42,3 +42,6 @@ yarn-error.log*
 public/sitemap*.xml
 public/robots.txt
 .contentlayer
+
+# typescript
+tsconfig.tsbuildinfo
